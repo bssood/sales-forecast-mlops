@@ -1,0 +1,34 @@
+{
+  "best_model": "random_forest",
+  "cv_rmse": 285.6572251954273,
+  "test_rmse": 280.1176608847776,
+  "test_mae": 105.94142697134193,
+  "test_r2": 0.9312317887857632,
+  "candidates": {
+    "decision_tree": {
+      "cv_rmse": 318.7304,
+      "params": {
+        "model__min_samples_leaf": 8,
+        "model__max_depth": 12
+      }
+    },
+    "random_forest": {
+      "cv_rmse": 285.6572,
+      "params": {
+        "model__n_estimators": 100,
+        "model__min_samples_leaf": 3,
+        "model__max_depth": 16
+      }
+    },
+    "gradient_boosting": {
+      "cv_rmse": 296.5142,
+      "params": {
+        "model__n_estimators": 200,
+        "model__max_depth": 4,
+        "model__learning_rate": 0.03
+      }
+    }
+  },
+  "train_rows": 7010,
+  "test_rows": 1753
+}
